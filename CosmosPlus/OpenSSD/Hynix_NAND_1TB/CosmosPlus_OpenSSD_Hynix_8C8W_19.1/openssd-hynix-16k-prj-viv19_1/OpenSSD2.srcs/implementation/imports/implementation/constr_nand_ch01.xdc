@@ -133,5 +133,6 @@ set_false_path -from [get_clocks CH1_DQSToNAND_ClockOut] -to [get_clocks clk_fpg
 set_false_path -from [get_clocks CH1_DQSFromNAND_Clock] -to [get_clocks CH1_DQSToNAND_ClockOut]
 # (end)
 
-set_property IODELAY_GROUP {} [get_cells V2NFC100DDR_1/inst/Inst_NPhy_Toggle_Top/Inst_NPhy_Toggle_Physical_Input/Inst_DQSIDELAYCTRL]
+#set_property IODELAY_GROUP {} [get_cells V2NFC100DDR_1/inst/Inst_NPhy_Toggle_Top/Inst_NPhy_Toggle_Physical_Input/Inst_DQSIDELAYCTRL]
+set_property LOC IDELAYCTRL_X0Y1 [get_cells V2NFC100DDR_1/inst/Inst_NPhy_Toggle_Top/Inst_NPhy_Toggle_Physical_Input/Inst_DQSIDELAYCTRL]
 set_property IODELAY_GROUP "BANK_0_IODELAY_GROUP" [get_cells V2NFC100DDR_1/inst/Inst_NPhy_Toggle_Top/Inst_NPhy_Toggle_Physical_Input/Inst_DQSIDELAY]
